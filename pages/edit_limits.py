@@ -10,6 +10,7 @@ COLUMN_LABEL_ALLOW = 'Превышать'
 COLUMN_LABELS = {
     'name': 'Имя Менеджера',
     'chat_id': 'ID чата',
+    'send_report': 'Присылать отчет',
 
     'is_active': 'Активен',
     'lead_count': COLUMN_LABEL_LIMIT_CNT,
@@ -37,6 +38,7 @@ COLUMN_LABELS = {
 COLUMN_HELPS = {
     'lead_count': 'Лимит лидов (кроме Instagram)',
     'is_allow_over_limit': 'Превышать лимит',
+    'send_report': 'Присылать отчет по лидам в персональный чат',
 
     'is_distribute_top_leads': 'ТОП (весь трафик)',
     'top_lead_count': 'Лимит ТОП (весь трафик)',

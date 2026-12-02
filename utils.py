@@ -19,6 +19,7 @@ def fetch_data():
         df = pd.DataFrame(response.json())
         boolean_columns = [
             'is_active',
+            'send_report',
             'is_allow_over_limit',
             'is_allow_over_limit_top',
             'is_allow_over_limit_inst_form',
